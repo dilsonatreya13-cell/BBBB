@@ -1,0 +1,280 @@
+margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background:#fff;
+
+    padding:60px;
+
+}
+
+.section-tag{
+
+    color:#4f5bd5;
+
+    font-size:14px;
+
+    letter-spacing:3px;
+
+    font-weight:700;
+
+}
+
+h1{
+
+    font-size:64px;
+
+    font-family:Georgia, serif;
+
+    margin:15px 0;
+
+    color:#2d2d2d;
+
+}
+
+.description{
+
+    color:#777;
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin-bottom:50px;
+
+}
+
+.events-container{
+
+    display:flex;
+
+    gap:50px;
+
+    align-items:flex-start;
+
+}
+
+/* Calendar */
+
+.calendar-box{
+
+    width:650px;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.calendar-header{
+
+    background:#252d3d;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 35px;
+
+}
+
+.calendar-header h3{
+
+    font-size:30px;
+
+}
+
+.calendar-header span{
+
+    font-size:26px;
+
+    cursor:pointer;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    color:#888;
+
+    padding:20px;
+
+    font-weight:600;
+
+}
+
+td{
+
+    text-align:center;
+
+    padding:18px;
+
+    font-size:18px;
+
+    color:#444;
+
+}
+
+.active-day{
+
+    background:#2962ff;
+
+    color:white;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+}
+
+/* Events */
+
+.event-list{
+
+    width:500px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.event-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+
+    gap:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.date-box{
+
+    width:70px;
+
+    height:70px;
+
+    background:#1d2c48;
+
+    border-radius:15px;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.date-box h2{
+
+    font-size:28px;
+
+}
+
+.date-box span{
+
+    font-size:12px;
+
+}
+
+.event-card h3{
+
+    margin-bottom:8px;
+
+    color:#222;
+
+}
+
+.event-card p{
+
+    color:#777;
+
+    margin-bottom:10px;
+
+}
+
+.badge{
+
+    padding:5px 12px;
+
+    border-radius:8px;
+
+    font-size:13px;
+
+}
+
+.exam{
+
+    background:#ffe0e0;
+
+    color:#d43c3c;
+
+}
+
+.meeting{
+
+    background:#dcecff;
+
+    color:#2962ff;
+
+}
+
+.sports{
+
+    background:#dff5df;
+
+    color:#28a745;
+
+}
+
+@media(max-width:1000px){
+
+    .events-container{
+
+        flex-direction:column;
+
+    }
+
+    .calendar-box,
+
+    .event-list{
+
+        width:100%;
+    }
